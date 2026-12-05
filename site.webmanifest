@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Kaiju Circuit",
+  "short_name": "Kaiju Circuit",
+  "description": "An isometric mecha action game set in three Japanese city districts.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#152934",
+  "theme_color": "#111c26",
+  "icons": [
+    { "src": "pilot-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "pilot-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
